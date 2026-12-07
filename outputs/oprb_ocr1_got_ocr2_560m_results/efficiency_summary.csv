@@ -1,0 +1,2 @@
+model_id,model_name,model_category,total_params,params_millions,model_size_mb,peak_vram_gib,single_image_latency_sec,mean_latency_sec,throughput_pages_per_sec,batch_size,max_new_tokens,n_success,sample_manifest_sha256,mean_cer,mean_wer,mean_token_precision,mean_token_recall,mean_token_f1,gpu_name
+stepfun-ai/GOT-OCR-2.0-hf,GOT-OCR-2.0 (560M),OCR,560528640,560.53,1069.12,13.506,18.4412,20.3997,0.049,8,1024,1499,6564c53982a11ca3,0.5495,0.7512,0.5881,0.4191,0.4546,Tesla T4

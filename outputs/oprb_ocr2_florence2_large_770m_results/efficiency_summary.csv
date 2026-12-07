@@ -1,0 +1,2 @@
+model_id,model_name,model_category,total_params,params_millions,model_size_mb,peak_vram_gib,single_image_latency_sec,mean_latency_sec,throughput_pages_per_sec,batch_size,max_new_tokens,n_success,sample_manifest_sha256,mean_cer,mean_wer,mean_token_precision,mean_token_recall,mean_token_f1,gpu_name
+florence-community/Florence-2-large-ft,Florence-2-large-ft (770M),OCR,770213888,770.21,1469.07,4.434,6.4557,1.9459,0.514,8,1024,1500,6564c53982a11ca3,0.581,0.8115,0.4888,0.355,0.3989,Tesla T4

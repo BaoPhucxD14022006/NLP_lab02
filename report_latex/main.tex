@@ -1,0 +1,247 @@
+\documentclass[10pt,a4paper,twocolumn]{article}
+
+\usepackage[utf8]{inputenc}
+\usepackage[T5]{fontenc}
+\usepackage[vietnamese]{babel}
+\usepackage[a4paper,top=1.2cm,bottom=1.25cm,left=1.2cm,right=1.2cm,columnsep=0.5cm]{geometry}
+\usepackage{amsmath,amssymb}
+\usepackage{array}
+\usepackage{booktabs}
+\usepackage{graphicx}
+\usepackage{xcolor}
+\usepackage{tabularx}
+\usepackage{enumitem}
+\usepackage{caption}
+\usepackage{balance}
+\usepackage[hidelinks]{hyperref}
+
+\addto\captionsvietnamese{%
+  \renewcommand{\abstractname}{Tóm tắt}%
+  \renewcommand{\refname}{Tài liệu tham khảo}%
+}
+
+\newcolumntype{L}[1]{>{\raggedright\arraybackslash}p{#1}}
+\newcolumntype{Y}{>{\raggedright\arraybackslash}X}
+
+\captionsetup{font=small,labelfont=bf,skip=2pt}
+\setlist{nosep,leftmargin=1.1em}
+\setlength{\textfloatsep}{5pt plus 2pt minus 2pt}
+\setlength{\dbltextfloatsep}{5pt plus 2pt minus 2pt}
+\setlength{\floatsep}{4pt plus 2pt minus 2pt}
+\setlength{\abovecaptionskip}{2pt}
+\setlength{\belowcaptionskip}{2pt}
+
+\renewcommand{\topfraction}{0.90}
+\renewcommand{\dbltopfraction}{0.88}
+\renewcommand{\textfraction}{0.08}
+\renewcommand{\floatpagefraction}{0.80}
+\renewcommand{\dblfloatpagefraction}{0.80}
+\setcounter{topnumber}{3}
+\setcounter{dbltopnumber}{4}
+
+\makeatletter
+\renewcommand\section{\@startsection{section}{1}{\z@}%
+  {-1.5ex \@plus -0.4ex \@minus -.2ex}%
+  {0.6ex \@plus .2ex}%
+  {\raggedright\normalfont\large\bfseries\color{blue!55!black}}}
+\renewcommand\subsection{\@startsection{subsection}{2}{\z@}%
+  {-1.1ex \@plus -0.3ex \@minus -.2ex}%
+  {0.4ex \@plus .2ex}%
+  {\raggedright\normalfont\normalsize\bfseries}}
+\makeatother
+
+\title{\vspace{-1.15cm}\Large\bfseries Đánh giá các mô hình ngôn ngữ--thị giác và OCR nhẹ trên ảnh tài liệu bị che khuất\vspace{-0.3cm}}
+\author{\normalsize Lê Bảo Phúc \quad|\quad MSSV: 24122021 \quad|\quad Code \& Results: \href{https://github.com/YOUR_USERNAME/YOUR_REPO}{\color{blue!60!black}\underline{GitHub}}\\[4pt]\rule{\textwidth}{0.4pt}\vspace{-0.35cm}}
+\date{}\vspace{-0.65cm}
+
+\begin{document}
+\maketitle
+\small
+\emergencystretch=1.5em
+
+\begin{abstract}
+Trong bài thực hành này, em đánh giá khả năng nhận dạng văn bản của 5 mô hình nhẹ dưới 1 tỷ tham số, gồm 3 mô hình được sử dụng cho OCR và 2 mô hình ngôn ngữ--thị giác đa năng. Thực nghiệm sử dụng trọng số tiền huấn luyện trên tập con phân tầng gồm 1.500 ảnh kiểm thử OPRB, với 1.000 ảnh che vùng chữ và 500 ảnh che vùng ngoài chữ. Trên GPU NVIDIA Tesla T4, Nougat-Base đạt WER thấp nhất là 0,6193 và F1 cao nhất là 0,5593, với thời gian xử lý theo lô 1,32 giây/trang. GOT-OCR-2.0 đạt CER trung bình thấp nhất là 0,5495, còn Florence-2-large-ft đạt CER trung vị thấp nhất là 0,6027 sau khi loại bỏ token đệm ở bước hậu xử lý. Kết quả phản ánh hiệu năng trên tập con đã chọn và chưa đại diện cho toàn bộ tập kiểm thử.
+\end{abstract}
+
+\section{Giới thiệu}
+Trong quá trình số hóa tài liệu, các vết mực, nét gạch xóa, con dấu, bụi bẩn và bút xóa có thể che mất một phần nội dung, gây khó khăn cho việc nhận dạng văn bản. Mục tiêu của bài thực hành là đánh giá độ chính xác, khả năng chống chịu che khuất và hiệu quả tính toán của các mô hình nhẹ.
+
+Em sử dụng bộ dữ liệu Occluded Pages Restoration Benchmark, viết tắt là OPRB \cite{oprb}, để so sánh 5 mô hình ở chế độ zero-shot, không huấn luyện hay tinh chỉnh trên tập kiểm thử. Em đồng thời điều chỉnh cách đọc nhãn trong notebook mẫu, sử dụng cùng một tập ảnh cho các mô hình và phân tích kết quả theo vùng, loại và mật độ che khuất.
+
+\section{Thống kê tập dữ liệu}
+OPRB kế thừa các trang bài báo arXiv từ DocBank \cite{docbank} và bổ sung các dạng che khuất tổng hợp. Tập kiểm thử có 9.000 ảnh, gồm 6.000 ảnh che vùng chữ, ký hiệu \texttt{text}, và 3.000 ảnh che vùng ngoài chữ, ký hiệu \texttt{nontext}.
+
+Theo yêu cầu của giảng viên, bài lab cần đánh giá 1.000 ảnh. Em sử dụng tập mẫu phân tầng gồm 1.500 ảnh, giữ tỷ lệ 2:1 giữa hai nhóm với 1.000 ảnh \texttt{text} và 500 ảnh \texttt{nontext}. Tập con bao gồm sáu loại che khuất: \texttt{Black\_Ink}, \texttt{White\_Burnt}, \texttt{White\_Whitener}, \texttt{Through\_Dust}, \texttt{Through\_Stamp} và \texttt{Sim}. Để đảm bảo khả năng tái lập và đồng nhất giữa cả 5 mô hình, em phân bổ chỉ tiêu theo phương pháp phần dư lớn nhất cho từng nhóm vùng và loại che khuất, sắp xếp tên tệp theo thứ tự từ điển, sau đó chọn ngẫu nhiên không hoàn lại bằng hạt giống cố định \texttt{RANDOM\_SEED = 42} kết hợp hàm băm SHA-256 theo từng cặp vùng và loại che khuất. Danh sách 1.500 ảnh thu được trên cả 5 notebook đều khớp cùng mã kiểm chứng \texttt{6564c53982a11ca3}. Các mô hình chỉ nhận ảnh trong \texttt{test/*/img/}; nhãn gốc chỉ được dùng để đánh giá.
+
+\begin{table}[!ht]
+\centering
+\caption{Thống kê 1.500 trang OPRB sau khi lọc token bố cục.}
+\label{tab:dataset}
+\setlength{\tabcolsep}{4pt}
+\resizebox{\columnwidth}{!}{%
+\begin{tabular}{@{}lrrrr@{}}
+\toprule
+\textbf{Tập con} & \textbf{Số trang} & \textbf{Từ GT TB} & \textbf{Trung vị} & \textbf{Kích thước ảnh TB} \\
+\midrule
+\texttt{text} & 1.000 & 536,68 & 501 & $791 \times 1030$ px \\
+\texttt{nontext} & 500 & 503,71 & 462 & $789 \times 1029$ px \\
+\midrule
+\textbf{Tổng} & \textbf{1.500} & \textbf{525,69} & \textbf{488} & \textbf{--} \\
+\bottomrule
+\end{tabular}%
+}
+\end{table}
+
+Trong các tệp \texttt{test/*/gt/}, mỗi dòng nhãn có 10 cột phân tách bằng tab, trong khi notebook mẫu yêu cầu ít nhất 11 cột. Em sửa điều kiện đọc nhãn và loại bỏ các token bố cục \texttt{\#\#LTLine\#\#} và \texttt{\#\#LTFigure\#\#} để tập trung đánh giá nội dung chữ. Sau khi lọc, không có trang rỗng; số từ trong nhãn gốc dao động từ 5 đến 1.453. Bảng~\ref{tab:dataset} trình bày thống kê tập con. Mỗi loại che khuất có 166--167 ảnh \texttt{text} và 71--90 ảnh \texttt{nontext}.
+
+\begin{table*}[t]
+\centering
+\caption{Đặc tả kiến trúc và thiết lập suy luận của 5 mô hình nhẹ được lựa chọn.}
+\label{tab:models}
+\footnotesize
+\setlength{\tabcolsep}{5pt}
+\begin{tabularx}{\textwidth}{@{}l c r l Y@{}}
+\toprule
+\textbf{Mô hình} & \textbf{Nhóm} & \textbf{Tham số} & \textbf{Độ phân giải / Lưới} & \textbf{Kiến trúc \& Cơ chế suy luận} \\
+\midrule
+\texttt{facebook/nougat-base} & OCR & 348,7M & $896 \times 672$ px & Swin Transformer + mBART theo kiến trúc encoder--decoder, chuyên trích xuất PDF học thuật sang text/Markdown; thêm tiêu chí dừng lặp đuôi. \\
+\texttt{stepfun-ai/GOT-OCR-2.0-hf} & OCR & 560,5M & $1024 \times 1024$ px & Vary-tiny encoder + Qwen2-0.5B decoder, OCR toàn trang đầu--cuối, dừng bằng token \texttt{<|im\_end|>}. \\
+\texttt{Florence-2-large-ft} & OCR & 770,2M & $768 \times 768$ px & DaViT + BART theo kiến trúc encoder--decoder, kích hoạt tác vụ OCR bằng prompt \texttt{<OCR>} với \texttt{num\_beams=1}. \\
+\texttt{SmolVLM-500M-Instruct} & VLM & 507,5M & Cạnh dài $\le 1024$ px & SigLIP + SmolLM2-360M, thuộc kiến trúc Idefics3, VLM siêu nhỏ gọn cho tác vụ đa phương thức tổng quát. \\
+\texttt{OpenGVLab/InternVL3-1B-hf} & VLM & 938,2M & Tối đa 4 mảnh $448 \times 448$ & InternViT-300M + Qwen2.5-0.5B, chia lưới ảnh động kèm ảnh thu nhỏ toàn trang. \\
+\bottomrule
+\end{tabularx}
+\end{table*}
+
+\begin{table*}[t]
+\centering
+\caption{Kết quả định lượng tổng thể trên 1.500 trang OPRB, lấy trung bình theo trang và đo thời gian trên Tesla T4.}
+\label{tab:overall}
+\setlength{\tabcolsep}{4.5pt}
+\resizebox{\textwidth}{!}{%
+\begin{tabular}{@{}l c c r r r r r r r r r@{}}
+\toprule
+\textbf{Mô hình} & \textbf{Loại} & \textbf{BS} & \textbf{CER} $\downarrow$ & \textbf{Med. CER} & \textbf{WER} $\downarrow$ & \textbf{Prec.} $\uparrow$ & \textbf{Rec.} $\uparrow$ & \textbf{F1} $\uparrow$ & \textbf{BS=1, s/trang} & \textbf{Theo lô, s/trang} & \textbf{VRAM, GiB} \\
+\midrule
+\textbf{Nougat-Base} & OCR & 8 & 0,5654 & 0,6144 & \textbf{0,6193} & \textbf{0,7846} & \textbf{0,4702} & \textbf{0,5593} & \textbf{6,39} & \textbf{1,32} & 1,91 \\
+\textbf{GOT-OCR-2.0} & OCR & 8 & \textbf{0,5495} & 0,6067 & 0,7512 & 0,5881 & 0,4191 & 0,4546 & 18,44 & 20,40 & 13,51 \\
+\textbf{Florence-2-large-ft} & OCR & 8 & 0,5810* & \textbf{0,6027} & 0,8115 & 0,4888 & 0,3550 & 0,3989 & 6,46 & 1,95 & 4,43 \\
+\midrule
+\textbf{InternVL3-1B-hf} & VLM & 4 & 0,7565 & 0,7313 & 0,9043 & 0,4582 & 0,3395 & 0,3682 & 30,65 & 8,13 & 2,82 \\
+\textbf{SmolVLM-500M-Instruct} & VLM & 4 & 0,9858 & 0,9745 & 1,0842 & 0,4665 & 0,0650 & 0,0763 & 15,35 & 9,06 & \textbf{1,50} \\
+\bottomrule
+\end{tabular}%
+}
+\vspace{1pt}
+\raggedright\scriptsize\textit{*Lưu ý hậu xử lý Florence-2:} Ở lần chạy theo lô mặc định, \texttt{post\_process\_generation} không tự xóa token \texttt{<pad>} khiến CER bị thổi phồng lên 1,9201; em đã sửa bước hậu xử lý để loại bỏ \texttt{<pad>} và chạy lại toàn bộ 1.500 ảnh trên Kaggle, bảo đảm 0 mẫu còn token đệm.
+\end{table*}
+
+\begin{figure*}[t]
+\centering
+\includegraphics[width=0.95\textwidth]{figures/fig1_region_comparison.pdf}
+\caption{So sánh WER và F1 giữa hai nhóm \texttt{text} và \texttt{nontext}.}
+\label{fig:region}
+\end{figure*}
+
+\section{Mô tả các mô hình}
+Em chọn Nougat-Base \cite{nougat}, GOT-OCR-2.0 \cite{got} và Florence-2-large-ft \cite{florence2} để thực hiện tác vụ OCR, đồng thời sử dụng hai VLM đa năng là SmolVLM-500M-Instruct \cite{smolvlm} và InternVL3-1B-hf \cite{internvl3}. Florence-2 là mô hình thị giác đa nhiệm nhưng được chạy với tác vụ OCR trong thực nghiệm này. Bảng~\ref{tab:models} mô tả kiến trúc và số tham số của từng mô hình.
+
+Em sử dụng GPU NVIDIA Tesla T4 với 15 GiB VRAM, trọng số \texttt{torch.float16}, giải mã tất định \texttt{do\_sample=False} và giới hạn \texttt{max\_new\_tokens=1024}. Để phù hợp với bộ nhớ GPU, ba mô hình OCR được chạy với kích thước lô bằng 8, còn hai mô hình VLM được chạy với kích thước lô bằng 4; bên cạnh đó, cả 5 mô hình đều được đo độ trễ đơn lẻ ở \texttt{BS=1} trên cùng điều kiện. Hai VLM dùng chung câu lệnh yêu cầu chép lại toàn bộ văn bản nhìn thấy theo thứ tự đọc tự nhiên, không suy đoán chữ bị che.
+
+\section{Kết quả thực nghiệm}
+Em sử dụng CER, WER, Token Precision, Recall, F1 và thời gian suy luận trung bình mỗi trang. CER và WER càng thấp càng tốt, còn Precision, Recall và F1 càng cao càng tốt. Các chỉ số nhận dạng được lấy trung bình theo từng trang. Token F1 không xét thứ tự từ, trong khi CER và WER dựa trên khoảng cách chỉnh sửa và có xét thứ tự.
+
+\subsection{Kết quả định lượng tổng thể}
+Bảng~\ref{tab:overall} tổng hợp kết quả trên tập con kiểm thử. GOT-OCR-2.0 gặp lỗi đọc kênh ảnh ở một mẫu \texttt{Sim}, chỉ hoàn tất 1.499/1.500 trang; các mô hình còn lại hoàn tất 1.500 trang. Vì vậy, khi so sánh trực tiếp cần lưu ý sự khác biệt này.
+
+Cả ba mô hình chạy tác vụ OCR đều có CER, WER thấp hơn và F1 cao hơn hai VLM đa năng. Nougat-Base đạt WER thấp nhất là 0,6193, Precision cao nhất là 0,7846 và F1 cao nhất là 0,5593. GOT-OCR-2.0 đạt CER trung bình thấp nhất là 0,5495, còn Florence-2 sau khi loại bỏ token đệm đạt CER trung bình 0,5810 và CER trung vị thấp nhất là 0,6027. Lợi thế của Nougat có thể liên quan đến việc mô hình được thiết kế cho tài liệu học thuật, tương đồng với miền dữ liệu OPRB.
+
+Giới hạn 1.024 token cũng ảnh hưởng đến độ đầy đủ của đầu ra. Có 975 trang của Nougat, 906 trang của GOT-OCR-2.0 và 886 trang của InternVL3-1B được đánh dấu có khả năng bị cắt ngắn. SmolVLM chỉ đạt Recall 0,0650 và F1 0,0763, đồng thời thường dừng sớm hoặc trả lời thay vì chép đầy đủ văn bản. Do đó, kết quả phản ánh cả năng lực nhận dạng lẫn thiết lập sinh văn bản hiện tại.
+
+\begin{figure*}[t]
+\centering
+\includegraphics[width=0.95\textwidth]{figures/fig2_occlusion_robustness.pdf}
+\caption{Khả năng chống chịu theo sáu loại che khuất và mật độ từ $0{,}5\%$ đến $2{,}0\%$.}
+\label{fig:robustness}
+\end{figure*}
+
+\begin{table*}[t]
+\centering
+\caption{Ví dụ định tính đối chiếu đầu ra thực tế của các mô hình trên cùng trang OPRB.}
+\label{tab:qual}
+\footnotesize
+\setlength{\tabcolsep}{5pt}
+\begin{tabularx}{\textwidth}{@{}L{3.2cm} L{3.6cm} Y@{}}
+\toprule
+\textbf{Mẫu ảnh \& nhãn gốc} & \textbf{Mô hình \& Chỉ số} & \textbf{Trích đoạn dự đoán \& Nhận xét} \\
+\midrule
+\textbf{Mẫu 1:} \texttt{text}, \texttt{Through\_Dust}, mật độ $2\%$, 210 từ.\newline GT: \textit{``This suggests that they should be a point of study, even apart from their ability...''} &
+\textbf{GOT-OCR-2.0:} WER 0,005, F1 0,995\newline
+\textbf{Nougat-Base:} WER 0,019, F1 0,986\newline
+\textbf{InternVL3-1B:} WER 0,990, F1 0,019 &
+GOT và Nougat chép gần như đầy đủ văn bản trên trang bị bụi che.\newline
+InternVL3 trả lời lệch hướng: \textit{``Yes, the transcription is complete.''} SmolVLM chỉ sinh 39 từ, đạt F1 0,265. \\
+\midrule
+\textbf{Mẫu 2:} \texttt{text}, \texttt{Black\_Ink}, mật độ $1\%$, bảng số gồm 234 từ.\newline GT: \textit{``Table 3--Continued Name SpType Date ... GJ 1111 M6.0Ve 20100305 -8.0 1.47''} &
+\textbf{InternVL3-1B:} WER 0,748, F1 0,495\newline
+\textbf{Nougat-Base:} WER 1,060, F1 0,444\newline
+\textbf{GOT-OCR-2.0:} WER 0,996, F1 0,009 &
+InternVL3 giữ được một phần cấu trúc bảng: \textit{``GJ 1111 M6.0Vc ... -8.0 1.47''}.\newline
+Nougat chèn mã LaTeX \texttt{\textbackslash begin\{tabular\}}, làm tăng WER.\newline
+GOT-OCR-2.0 dừng sớm bất thường, chỉ xuất ra chuỗi \textit{``22''}. \\
+\midrule
+\textbf{Mẫu 3:} \texttt{nontext}, \texttt{Through\_Stamp}, 5 từ.\newline GT: \textit{``Figure 11. Figure 12. 26''} &
+\textbf{GOT / InternVL3:} WER 0,000, F1 1,000\newline
+\textbf{Florence-2:} CER 2,917, WER 1,600, F1 0,000 &
+GOT và InternVL3 bỏ qua đồ thị và con dấu, khớp hoàn toàn với nhãn gốc.\newline
+Sau khi loại bỏ \texttt{<pad>}, Florence-2 vẫn đọc lẫn số trục đồ thị và chữ trên con dấu \textit{``APPEOVED''}, làm CER giữ ở mức 2,917. \\
+\bottomrule
+\end{tabularx}
+\end{table*}
+
+\begin{figure*}[t]
+\centering
+\includegraphics[width=0.95\textwidth]{figures/fig3_efficiency_tradeoff.pdf}
+\caption{Đánh đổi giữa F1, thời gian, số tham số và so sánh tốc độ xử lý đơn lẻ với xử lý theo lô.}
+\label{fig:efficiency}
+\end{figure*}
+
+\subsection{So sánh theo vùng che khuất}
+Hình~\ref{fig:region} cho thấy 4 trong 5 mô hình có F1 cao hơn trên nhóm \texttt{nontext}. Chẳng hạn, F1 của Nougat-Base tăng từ 0,5275 trên \texttt{text} lên 0,6230 trên \texttt{nontext}; GOT-OCR-2.0 tăng từ 0,4390 lên 0,4859. Điều này phù hợp với việc chữ ít bị che trực tiếp hơn ở nhóm \texttt{nontext}. Tuy nhiên, WER của 4 mô hình lại cao hơn ở nhóm này. Với GOT-OCR-2.0, WER tăng từ 0,7189 lên 0,8159; với InternVL3-1B, WER tăng từ 0,8704 lên 0,9719. Một nguyên nhân có thể là thứ tự đọc khác nhãn gốc hoặc mô hình nhận thêm chữ trong hình và chú thích. Hai nhóm cũng có đặc điểm trang khác nhau nên chưa thể quy toàn bộ chênh lệch cho vị trí che khuất.
+
+\subsection{Khả năng chống chịu che khuất}
+Hình~\ref{fig:robustness} trình bày F1 theo loại che khuất và WER theo mật độ diện tích che khuất.
+\begin{itemize}
+  \item \textbf{Bụi mờ:} \texttt{Through\_Dust} cho F1 cao nhất ở GOT-OCR-2.0, Florence-2 và InternVL3-1B, lần lượt là 0,513; 0,416 và 0,379. Nhiễu bụi có thể vẫn giữ được một phần nét chữ.
+  \item \textbf{Con dấu:} \texttt{Through\_Stamp} cho F1 thấp nhất ở Nougat, Florence-2 và InternVL3-1B, lần lượt là 0,531; 0,370 và 0,350. Các ký tự trên dấu có thể bị nhận nhầm thành nội dung tài liệu. Dạng \texttt{Sim} cũng cho F1 thấp ở một số mô hình.
+  \item \textbf{Vết trắng:} GOT-OCR-2.0 đạt F1 thấp nhất là 0,420 ở \texttt{White\_Whitener}; thông tin nét chữ bị mất có thể gây khó khăn cho nhận dạng.
+  \item \textbf{Mật độ:} Khi diện tích che khuất tăng từ $0{,}5\%$ lên $2\%$, WER của Nougat chỉ tăng từ 0,6064 lên 0,6250. GOT-OCR-2.0 dao động mạnh hơn, với WER tăng từ 0,7073 lên 0,8058 tại mức $1\%$. Xu hướng không đồng nhất ở mọi mô hình.
+\end{itemize}
+
+\subsection{Ví dụ định tính}
+Bảng~\ref{tab:qual} trình bày ba trường hợp thực tế. Ở mẫu 1, GOT-OCR-2.0 và Nougat nhận dạng gần như đầy đủ văn bản bị bụi che, trong khi InternVL3 trả lời không đúng yêu cầu. Ở mẫu 2, InternVL3 giữ được một phần cấu trúc bảng số, còn Nougat sinh thêm mã LaTeX và GOT-OCR-2.0 dừng sớm. Ở mẫu 3, GOT-OCR-2.0 và InternVL3 khớp hoàn toàn với nhãn gốc; Florence-2 dù đã loại token đệm vẫn đọc thêm số trục đồ thị và chữ trên con dấu. Các ví dụ cho thấy lỗi không chỉ đến từ che khuất mà còn từ cách biểu diễn đầu ra.
+
+\subsection{Hiệu quả tính toán}
+Hình~\ref{fig:efficiency} so sánh thời gian xử lý, số tham số và F1 trên Tesla T4. Nougat-Base có 348,7 triệu tham số, dùng 1,91 GiB VRAM, đạt F1 cao nhất và xử lý theo lô với kích thước lô 8 trong 1,32 giây/trang. Tốc độ này nhanh gấp khoảng 15,4 lần GOT-OCR-2.0, đồng thời F1 cao hơn 0,1047.
+
+GOT-OCR-2.0 sử dụng nhiều VRAM nhất, ở mức 13,51 GiB với kích thước lô 8, và mất 20,40 giây/trang khi xử lý theo lô. Florence-2 với kích thước lô 8 đạt 1,95 giây/trang theo lô và 6,46 giây/trang khi chạy đơn lẻ, sử dụng 4,43 GiB VRAM, cho thấy hiệu quả tính toán cân bằng sau khi sửa bước hậu xử lý. Hai VLM chạy với kích thước lô 4 cần 8,13--9,06 giây/trang; SmolVLM dùng ít VRAM nhất với 1,50 GiB nhưng F1 thấp. Do nhóm OCR dùng kích thước lô 8 còn nhóm VLM dùng kích thước lô 4, cột \texttt{BS=1} trong Bảng~\ref{tab:overall} phản ánh so sánh tốc độ ngang bằng hơn cho từng ảnh đơn lẻ. Đây là kết quả của cấu hình thực nghiệm đã sử dụng, không phải tốc độ cố định của mô hình trên mọi phần cứng hoặc kích thước lô.
+
+\balance
+\section{Kết luận}
+Trên tập con 1.500 ảnh kiểm thử OPRB, ba mô hình chạy tác vụ OCR có CER, WER thấp hơn và F1 cao hơn hai VLM đa năng. Em đánh giá Nougat-Base phù hợp nhất trong thiết lập hiện tại nhờ WER 0,6193, F1 0,5593 và tốc độ theo lô 1,32 giây/trang. GOT-OCR-2.0 là lựa chọn đáng cân nhắc nếu ưu tiên CER trung bình 0,5495, còn Florence-2 đạt sự cân bằng tốt giữa tốc độ 1,95 giây/trang và CER trung vị 0,6027 sau hậu xử lý. SmolVLM tiết kiệm VRAM nhưng có độ đầy đủ nhận dạng thấp.
+
+Mặc dù các mô hình chạy tác vụ OCR đạt kết quả tốt hơn hai VLM đa năng, tỷ lệ lỗi nhận dạng tuyệt đối vẫn còn cao; ngay cả mô hình tốt nhất là Nougat-Base vẫn có WER ở mức $61{,}93\%$ và Recall chỉ đạt $47{,}02\%$. Điều này cho thấy việc nhận dạng đầy đủ văn bản trên tài liệu học thuật bị che khuất vẫn là một bài toán khó đối với các mô hình nhẹ.
+
+Để cải thiện hơn nữa độ tin cậy của kết quả, em cần xử lý ảnh lỗi của GOT-OCR-2.0, kiểm tra ảnh hưởng của giới hạn 1.024 token và chuẩn hóa cách biểu diễn văn bản, đặc biệt với mã LaTeX và thứ tự đọc của tài liệu nhiều cột.
+
+\begin{thebibliography}{9}\setlength{\itemsep}{1pt}\footnotesize
+\bibitem{oprb} K. Purkayastha, \textit{OPRB: Occluded Pages Restoration Benchmark}, Hugging Face Datasets, 2026.
+\bibitem{docbank} M. Li et al., ``DocBank: A Benchmark Dataset for Document Layout Analysis,'' \textit{COLING}, 2020.
+\bibitem{nougat} L. Blecher et al., ``Nougat: Neural Optical Understanding for Academic Documents,'' \textit{arXiv:2308.13418}, 2023.
+\bibitem{got} H. Wei et al., ``General OCR Theory: Towards OCR-2.0 via a Unified End-to-end Model,'' \textit{arXiv:2409.01704}, 2024.
+\bibitem{florence2} B. Xiao et al., ``Florence-2: Advancing a Unified Representation for a Variety of Vision Tasks,'' \textit{CVPR}, 2024.
+\bibitem{smolvlm} A. Marafioti et al., ``SmolVLM: Redefining Small and Efficient Multimodal Models,'' \textit{arXiv:2504.05299}, 2025.
+\bibitem{internvl3} J. Zhu et al., ``InternVL3: Exploring Advanced Training and Test-Time Recipes for Open-Source Multimodal Models,'' \textit{arXiv:2504.10479}, 2025.
+\end{thebibliography}
+
+\end{document}

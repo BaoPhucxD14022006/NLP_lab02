@@ -1,0 +1,21 @@
+{
+  "mean_cer": 0.7564992681398086,
+  "mean_wer": 0.9042576803295027,
+  "mean_token_precision": 0.4582117995211184,
+  "mean_token_recall": 0.3394997873429732,
+  "mean_token_f1": 0.368175233303376,
+  "mean_latency_sec": 8.125812498479327,
+  "model_id": "OpenGVLab/InternVL3-1B-hf",
+  "model_name": "InternVL3-1B-hf (938M)",
+  "model_category": "VLM",
+  "total_params": 938193024,
+  "model_size_mb": 1789.461181640625,
+  "peak_vram_gib": 2.824925422668457,
+  "single_image_latency_sec": 30.649319923000007,
+  "throughput_pages_per_sec": 0.12306461663829199,
+  "n_success": 1500,
+  "n_skipped_empty_gt": 0,
+  "n_errors": 0,
+  "n_possibly_truncated": 886,
+  "stopped_early": false
+}

@@ -1,0 +1,2 @@
+model_id,model_name,model_category,total_params,params_millions,model_size_mb,peak_vram_gib,single_image_latency_sec,mean_latency_sec,throughput_pages_per_sec,batch_size,max_new_tokens,n_success,sample_manifest_sha256,mean_cer,mean_wer,mean_token_precision,mean_token_recall,mean_token_f1,gpu_name
+facebook/nougat-base,Nougat-Base (350M),OCR,348687992,348.69,665.07,1.914,6.3911,1.3249,0.755,8,1024,1500,6564c53982a11ca3,0.5654,0.6193,0.7846,0.4702,0.5593,Tesla T4

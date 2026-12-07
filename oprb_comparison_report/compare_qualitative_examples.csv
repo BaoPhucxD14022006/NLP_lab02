@@ -1,0 +1,1165 @@
+qual_group,sample_id,category,occlusion_type,occlusion_density,model_label,cer,wer,token_f1,gt_words,pred_words,ground_truth,prediction
+best_shared,Black_Ink__0p5pct__1.tar_1401.0116.gz_SDM_10_ori,text,Black_Ink,0p5pct,GOT-OCR-2.0 (560M),0.0,0.0,1.0,5.0,5.0,"remote homology detection, Bioinformatics, 2008.","remote homology detection, Bioinformatics, 2008."
+best_shared,Black_Ink__0p5pct__1.tar_1401.0116.gz_SDM_10_ori,text,Black_Ink,0p5pct,Florence-2-large-ft (770M),0.0,0.0,1.0,5.0,5.0,"remote homology detection, Bioinformatics, 2008.","remote homology detection, Bioinformatics, 2008."
+best_shared,Black_Ink__0p5pct__1.tar_1401.0116.gz_SDM_10_ori,text,Black_Ink,0p5pct,Nougat-Base (350M),0.0,0.0,1.0,5.0,5.0,"remote homology detection, Bioinformatics, 2008.","remote homology detection, Bioinformatics, 2008."
+best_shared,Black_Ink__0p5pct__1.tar_1401.0116.gz_SDM_10_ori,text,Black_Ink,0p5pct,InternVL3-1B-hf (938M),0.020833333333333332,0.2,0.8000000000000002,5.0,5.0,"remote homology detection, Bioinformatics, 2008.","remote homology detection, Bioinformatics, 2005."
+best_shared,Black_Ink__0p5pct__1.tar_1401.0116.gz_SDM_10_ori,text,Black_Ink,0p5pct,SmolVLM-500M-Instruct,0.0625,0.6,0.4000000000000001,5.0,5.0,"remote homology detection, Bioinformatics, 2008.",Remote homology detection. Bioinformatics. 2006.
+best_shared,Through_Stamp__110.tar_1804.08111.gz_RCregular-arXiv-2018-04-20_49_ori,text,Through_Stamp,110.tar_1804.08111.gz_RCregular-arXiv-2018-04-20_49_ori,GOT-OCR-2.0 (560M),0.00528169014084507,0.03636363636363636,0.9636363636363636,165.0,165.0,"[22] A. Sinclair, P. Srivastava, and M. Thurley. Approximation algorithms for two-state anti- ferromagnetic spin systems on bounded degree graphs. Journal of Statistical Physics, 155(4):666– 686, 2014. [23] A. Sinclair, P. Srivastava, and Y. Yin. Spatial mixing and approximation algorithms for graphs with bounded connective constant. In 54th Annual IEEE Symposium on Foundations of Computer Science, FOCS 2013, pages 300–309, 2013. [24] L. E. Thomas. Bound on the mass gap for ﬁnite volume stochastic Ising models at low temperature. Communications in Mathematical Physics, 126(1):1–11, 1989. [25] D. Weitz. Counting independent sets up to the tree threshold. In Proceedings of the 38th Annual ACM Symposium on Theory of Computing (STOC), pages 140–149, 2006. [26] Y. Yin and C. Zhang. Sampling in Potts model on sparse random graphs. In Approximation, Ran- domization, and Combinatorial Optimization. Algorithms and Techniques, APPROX/RANDOM 2016, pages 47:1–47:22, 2016. [27] J. Zhang, H. Liang, and F. Bai. Approximating partition functions of the two-state spin system. Information Processing Letters, 111(14):702 – 710, 2011. 49","[22] A. Sinclair, P. Srivastava, and M. Thurley. Approximation algorithms for two-state anti-
+ferromagnetic spin systems on bounded degree graphs. Journal of Statistical Physics, 155(4):666-
+686, 2014.
+[23] A. Sinclair, P. Srivastava, and Y. Yin. Spatial mixing and approximation algorithms for
+graphs with bounded connective constant. In 54th Annual IEEE Symposium on Foundations
+of Computer Science, FOCS 2013, pages 300-309, 2013.
+[24] L. E. Thomas. Bound on the mass gap for finite volume stochastic Ising models at low
+temperature. Communications in Mathematical Physics, 126(1):1-11, 1989.
+[25] D. Weitz. Counting independent sets up to the tree threshold. In Proceedings of the 38th
+Annual ACM Symposium on Theory of Computing (STOC), pages 140-149, 2006.
+[26] Y. Yin and C. Zhang. Sampling in Potts model on sparse random graphs. In Approximation, Ran-
+domization, and Combinatorial Optimization. Algorithms and Techniques, APPROX/RANDOM
+2016, pages 47:1-47:22, 2016.
+[27] J. Zhang, H. Liang, and F. Bai. Approximating partition functions of the two-state spin system.
+Information Processing Letters, 111(14):702 - 710, 2011.
+49"
+best_shared,Through_Stamp__110.tar_1804.08111.gz_RCregular-arXiv-2018-04-20_49_ori,text,Through_Stamp,110.tar_1804.08111.gz_RCregular-arXiv-2018-04-20_49_ori,InternVL3-1B-hf (938M),0.09595070422535211,0.16363636363636364,0.888178913738019,165.0,148.0,"[22] A. Sinclair, P. Srivastava, and M. Thurley. Approximation algorithms for two-state anti- ferromagnetic spin systems on bounded degree graphs. Journal of Statistical Physics, 155(4):666– 686, 2014. [23] A. Sinclair, P. Srivastava, and Y. Yin. Spatial mixing and approximation algorithms for graphs with bounded connective constant. In 54th Annual IEEE Symposium on Foundations of Computer Science, FOCS 2013, pages 300–309, 2013. [24] L. E. Thomas. Bound on the mass gap for ﬁnite volume stochastic Ising models at low temperature. Communications in Mathematical Physics, 126(1):1–11, 1989. [25] D. Weitz. Counting independent sets up to the tree threshold. In Proceedings of the 38th Annual ACM Symposium on Theory of Computing (STOC), pages 140–149, 2006. [26] Y. Yin and C. Zhang. Sampling in Potts model on sparse random graphs. In Approximation, Ran- domization, and Combinatorial Optimization. Algorithms and Techniques, APPROX/RANDOM 2016, pages 47:1–47:22, 2016. [27] J. Zhang, H. Liang, and F. Bai. Approximating partition functions of the two-state spin system. Information Processing Letters, 111(14):702 – 710, 2011. 49","[22] A. Sinclair, P. Srivastava, and M. Thurley. Approximation algorithms for two-state antiferromagnetic spin systems on bounded degree graphs. Journal of Statistical Physics, 155(4):668, 2014.
+
+[23] A. Sinclair, P. Srivastava, and Y. Yin. Spatial mixing and approximation algorithms for 54th Annual IEEE Symposium on Foundations of Computer Science, 300-309, 2013.
+
+[24] L. E. Thomas. Bound on the mass gap for finite volume stochastic Ising models at low temperature. Communications in Mathematical Physics, 126(1):1-11, 1989.
+
+[25] D. Weitz. Counting independent sets sets up the tree threshold. In Proceedings of the 38th Annual ACM Symposium on Theory of Computing (STOC), pages 140-149, 2006.
+
+[26] Y. Yin and C. Zhang. Sampling in Potts model on sparse random graphs. In Approximation, Randomization, and Combinatorial Optimization. Algorithms and Techniques, pages 47:1-47:22, 2016.
+
+[27] J. Zhang, H. Liang, and F. Bai. Approximating partition functions of the two-state spin system. Information Processing Letters, 111(14):702, 2011."
+best_shared,Through_Stamp__110.tar_1804.08111.gz_RCregular-arXiv-2018-04-20_49_ori,text,Through_Stamp,110.tar_1804.08111.gz_RCregular-arXiv-2018-04-20_49_ori,Nougat-Base (350M),0.15669014084507044,0.28484848484848485,0.7909967845659164,165.0,146.0,"[22] A. Sinclair, P. Srivastava, and M. Thurley. Approximation algorithms for two-state anti- ferromagnetic spin systems on bounded degree graphs. Journal of Statistical Physics, 155(4):666– 686, 2014. [23] A. Sinclair, P. Srivastava, and Y. Yin. Spatial mixing and approximation algorithms for graphs with bounded connective constant. In 54th Annual IEEE Symposium on Foundations of Computer Science, FOCS 2013, pages 300–309, 2013. [24] L. E. Thomas. Bound on the mass gap for ﬁnite volume stochastic Ising models at low temperature. Communications in Mathematical Physics, 126(1):1–11, 1989. [25] D. Weitz. Counting independent sets up to the tree threshold. In Proceedings of the 38th Annual ACM Symposium on Theory of Computing (STOC), pages 140–149, 2006. [26] Y. Yin and C. Zhang. Sampling in Potts model on sparse random graphs. In Approximation, Ran- domization, and Combinatorial Optimization. Algorithms and Techniques, APPROX/RANDOM 2016, pages 47:1–47:22, 2016. [27] J. Zhang, H. Liang, and F. Bai. Approximating partition functions of the two-state spin system. Information Processing Letters, 111(14):702 – 710, 2011. 49","* [22] A. Sinclair, P. Srivastava, and M. Thurley. Approximation algorithms for two-state anti-ferromagnetic spin systems on bounded degree graphs. _Journal of Statistical Physics_, 155(4):666-686, 2014.
+* [23] A. Sinclair, P. Srivastava, and Y. Yin. Spatial mixing and approximation algorithms for graphs with bounded connective constant. In _54th Annual IEEE Symposium on Foundations of Computer Science, FOCS 2013_, pages 300-309, 2013.
+* [24] L. E. Thomas. Bound on the mass gap for finite volume stochastic Ising models at low temperature. _Communications in Mathematical Physics_, 126(1):1-11, 1989.
+* [25] D. Weitz. Counting independent sets up to the tree threshold. In _Proceedings of the 38th Annual ACM Symposium on Theory of Computing_ (STOC), pages 140-149, 2006.
+* [26] Y. Yin and C. Zhang. Sampling in Potts model on sparse random graphs. In _Approximation, Randomization, and Combinatorial Optimization. Algorithms and Techniques, APPROX/RANDOM 2016_, pages 47:1-47:22, 2016.
+* 710, 2011."
+best_shared,Through_Stamp__110.tar_1804.08111.gz_RCregular-arXiv-2018-04-20_49_ori,text,Through_Stamp,110.tar_1804.08111.gz_RCregular-arXiv-2018-04-20_49_ori,SmolVLM-500M-Instruct,0.2640845070422535,0.3575757575757576,0.7266666666666668,165.0,135.0,"[22] A. Sinclair, P. Srivastava, and M. Thurley. Approximation algorithms for two-state anti- ferromagnetic spin systems on bounded degree graphs. Journal of Statistical Physics, 155(4):666– 686, 2014. [23] A. Sinclair, P. Srivastava, and Y. Yin. Spatial mixing and approximation algorithms for graphs with bounded connective constant. In 54th Annual IEEE Symposium on Foundations of Computer Science, FOCS 2013, pages 300–309, 2013. [24] L. E. Thomas. Bound on the mass gap for ﬁnite volume stochastic Ising models at low temperature. Communications in Mathematical Physics, 126(1):1–11, 1989. [25] D. Weitz. Counting independent sets up to the tree threshold. In Proceedings of the 38th Annual ACM Symposium on Theory of Computing (STOC), pages 140–149, 2006. [26] Y. Yin and C. Zhang. Sampling in Potts model on sparse random graphs. In Approximation, Ran- domization, and Combinatorial Optimization. Algorithms and Techniques, APPROX/RANDOM 2016, pages 47:1–47:22, 2016. [27] J. Zhang, H. Liang, and F. Bai. Approximating partition functions of the two-state spin system. Information Processing Letters, 111(14):702 – 710, 2011. 49","A. Sinclair, P. Srivastava, and M. Thurey. Approximation algorithms for two-state anti-ferromagnetic spin systems on bounded degree graphs. Journal of Statistical Physics, 155(4):666-684, 2006. B. Sinclair, P. Srivastava, and Y. Yin. Spatial mixing and approximation algorithms for graphs with bounded connected constant temperature. In 54th IEEE Symposium on Foundations of Computer Science, pages 309-313, 2009. C. L. E. Thomas. Bound on the mass gap for finite volume stochastic ising models at low temperature. In 126(1):1-11, 1998. D. Weitz. Counting independent sets up to the tree threshold. In Proceedings of the 35th Annual ACM Symposium on Theory of Computing, pages 140-199, 2006. E. Y. Yin and Z. Zhang. Sampling Potts models on sparse random graphs. In 47(1):427-432, 2011. F. Zhang, H. Li, and F. Ba. Approximation partitioning functions of the two-state spin system. In 111(4):701-710, 2011."
+best_shared,Through_Stamp__110.tar_1804.08111.gz_RCregular-arXiv-2018-04-20_49_ori,text,Through_Stamp,110.tar_1804.08111.gz_RCregular-arXiv-2018-04-20_49_ori,Florence-2-large-ft (770M),0.11443661971830986,0.41818181818181815,0.6794871794871795,165.0,147.0,"[22] A. Sinclair, P. Srivastava, and M. Thurley. Approximation algorithms for two-state anti- ferromagnetic spin systems on bounded degree graphs. Journal of Statistical Physics, 155(4):666– 686, 2014. [23] A. Sinclair, P. Srivastava, and Y. Yin. Spatial mixing and approximation algorithms for graphs with bounded connective constant. In 54th Annual IEEE Symposium on Foundations of Computer Science, FOCS 2013, pages 300–309, 2013. [24] L. E. Thomas. Bound on the mass gap for ﬁnite volume stochastic Ising models at low temperature. Communications in Mathematical Physics, 126(1):1–11, 1989. [25] D. Weitz. Counting independent sets up to the tree threshold. In Proceedings of the 38th Annual ACM Symposium on Theory of Computing (STOC), pages 140–149, 2006. [26] Y. Yin and C. Zhang. Sampling in Potts model on sparse random graphs. In Approximation, Ran- domization, and Combinatorial Optimization. Algorithms and Techniques, APPROX/RANDOM 2016, pages 47:1–47:22, 2016. [27] J. Zhang, H. Liang, and F. Bai. Approximating partition functions of the two-state spin system. Information Processing Letters, 111(14):702 – 710, 2011. 49","[22] A. Sinclair, P. Srivastava, and M. Thurley. Approximation algorithms for two-state anti-fermagnetic spin systems on bounded degree graphs. Journal of Statistical Physics, 155(4)666-666-666, 2014.[23) A. Sinclair, P, Srivatava,and Y. Y. Binlal mixing and approximate algorithms forgraphs with bounded concrete constant. In 54th Annual IEEF Symposium on Foundationsof Computer Science, FOCS 2013, pages 300-309, 2013.[24] L. E. Thomas. Bound on the mass gap for fine volume stochastic Ising models at lowtemperature. Communications set up to the tree threshold, 1261(1, 11, 11-11, 1989.[25] D. Weitz. Counting independent sets to theTree threshold, In Processings of the 38thAnnual ACM Symposium in Theory of Computing (STOC), pages 140-149, 2006.[26] Y.Y. Yin and Zhang, Sampling in Potts model on sparse random random techniques, Ran-domination, and combinatorial Optimization. Algorithms and Techniques, APPROX/RANDOM2016, pages 47:1:47:22, 2016.[27] J. Zhang H.iang, and F. Bai. Approximately partition functions of the two-State spin system.Information Processing Letters, 111(14):702-710, 2011.49APPROVED"
+best_shared,White_Burnt__0p5pct__101.tar_1506.09174.gz_egpaper_for_review_7_ori,text,White_Burnt,0p5pct,GOT-OCR-2.0 (560M),0.0,0.0,1.0,22.0,22.0,forms the previous approach in the domain of the coin clas- siﬁcation by using the hierarchical structure of the RIC la- bels.,"forms the previous approach in the domain of the coin clas-
+siﬁcation by using the hierarchical structure of the RIC la-
+bels."
+best_shared,White_Burnt__0p5pct__101.tar_1506.09174.gz_egpaper_for_review_7_ori,text,White_Burnt,0p5pct,Florence-2-large-ft (770M),0.031496062992125984,0.18181818181818182,0.8571428571428572,22.0,20.0,forms the previous approach in the domain of the coin clas- siﬁcation by using the hierarchical structure of the RIC la- bels.,forms the previous approach in the domain of the coin class-sification by using the Hierarchical structure of the RIC la-bels.0
+best_shared,White_Burnt__0p5pct__101.tar_1506.09174.gz_egpaper_for_review_7_ori,text,White_Burnt,0p5pct,Nougat-Base (350M),0.031496062992125984,0.18181818181818182,0.8571428571428572,22.0,20.0,forms the previous approach in the domain of the coin clas- siﬁcation by using the hierarchical structure of the RIC la- bels.,forms the previous approach in the domain of the coin classification by using the hierarchical structure of the RIC labels.
+best_shared,White_Burnt__0p5pct__101.tar_1506.09174.gz_egpaper_for_review_7_ori,text,White_Burnt,0p5pct,InternVL3-1B-hf (938M),0.031496062992125984,0.18181818181818182,0.8571428571428572,22.0,20.0,forms the previous approach in the domain of the coin clas- siﬁcation by using the hierarchical structure of the RIC la- bels.,forms the previous approach in the domain of the coin classification by using the hierarchical structure of the RIC labels.
+best_shared,White_Burnt__0p5pct__101.tar_1506.09174.gz_egpaper_for_review_7_ori,text,White_Burnt,0p5pct,SmolVLM-500M-Instruct,0.05511811023622047,0.2727272727272727,0.7999999999999999,22.0,18.0,forms the previous approach in the domain of the coin clas- siﬁcation by using the hierarchical structure of the RIC la- bels.,forms the previous approach in the domain of the coin-class-siffication by using the hierarchical structure of the RIC-la-bells.
+hardest_shared,White_Burnt__1p0pct__101.tar_1804.04720.gz_prefix_27_ori,text,White_Burnt,1p0pct,GOT-OCR-2.0 (560M),0.12972972972972974,0.22666666666666666,0.7999999999999999,75.0,70.0,log log σ)) against O(n((cid:96) log σ)1/c log((cid:96) log σ)) for the ﬁrst extension method. It can be seen that for large log σ the space saving can be signiﬁcant. In the particular case where log σ = Ω(log n/(log log n)k) for some constant k and the | | (cid:96) = (log log n)k we can obtain O( P /B + k) using only O(n(log (cid:96) + log log σ)) bits of space. 28,"log log 0) against O(n(6 log 0)1/0 log(6 log 0)) for the first extension method. It
+can be seen that for large log 0 the space saving can be significant. In the
+particular case where log 0 = 0(log n/(log log n)k) for some constant k and the
+ℓ = (log log n)k we can obtain O([P]/B + k) using only O(n(log E + log log 0))
+bits of space."
+hardest_shared,White_Burnt__1p0pct__101.tar_1804.04720.gz_prefix_27_ori,text,White_Burnt,1p0pct,InternVL3-1B-hf (938M),0.1945945945945946,0.30666666666666664,0.7659574468085107,75.0,66.0,log log σ)) against O(n((cid:96) log σ)1/c log((cid:96) log σ)) for the ﬁrst extension method. It can be seen that for large log σ the space saving can be signiﬁcant. In the particular case where log σ = Ω(log n/(log log n)k) for some constant k and the | | (cid:96) = (log log n)k we can obtain O( P /B + k) using only O(n(log (cid:96) + log log σ)) bits of space. 28,log log σ) against O(n log n)1/4 log(ℓ(σ)) for the first extension method. It can be seen that for large log σ the space saving can be significant. In the particular case where log σ = 21[log n]4 for some constant k and the ℓ = (log log n)4 we can obtain O(|P|/B + k) using only O(n log ℓ + log σ) bits of space.
+hardest_shared,White_Burnt__1p0pct__101.tar_1804.04720.gz_prefix_27_ori,text,White_Burnt,1p0pct,Florence-2-large-ft (770M),0.2918918918918919,0.5066666666666667,0.5942028985507245,75.0,63.0,log log σ)) against O(n((cid:96) log σ)1/c log((cid:96) log σ)) for the ﬁrst extension method. It can be seen that for large log σ the space saving can be signiﬁcant. In the particular case where log σ = Ω(log n/(log log n)k) for some constant k and the | | (cid:96) = (log log n)k we can obtain O( P /B + k) using only O(n(log (cid:96) + log log σ)) bits of space. 28,log log (0) against (Ont(log) or(log(1/1/2/log(0) for the first extension method. Itcan be seen that for large logo the space saving can be significant. In theparticular case case where log o (2log(n) or (log log n) for some constant K and thef = log log ny) we can obtain (P/1) or [log log N) for using only (Ot(log (0/1(log n) bits of space.28
+hardest_shared,White_Burnt__1p0pct__101.tar_1804.04720.gz_prefix_27_ori,text,White_Burnt,1p0pct,Nougat-Base (350M),0.37027027027027026,0.5066666666666667,0.6016260162601627,75.0,48.0,log log σ)) against O(n((cid:96) log σ)1/c log((cid:96) log σ)) for the ﬁrst extension method. It can be seen that for large log σ the space saving can be signiﬁcant. In the particular case where log σ = Ω(log n/(log log n)k) for some constant k and the | | (cid:96) = (log log n)k we can obtain O( P /B + k) using only O(n(log (cid:96) + log log σ)) bits of space. 28,\(\log\log\sigma)\)) against \(O(n(\ell\log\sigma)^{1/c}\log(\ell\log\sigma))\) for the first extension method. It can be seen that for large \(\log\sigma\) the space saving can be significant. In the particular case where \(\log\sigma=\Omega(\log n/(\log\log n)^{k})\) for some constant \(k\) and the \(\ell=(\log\log n)^{k}\) we can obtain \(O(|P|/B+k)\) using only \(O(n(\log\ell+\log\log\sigma))\) bits of space.
+hardest_shared,White_Burnt__1p0pct__101.tar_1804.04720.gz_prefix_27_ori,text,White_Burnt,1p0pct,SmolVLM-500M-Instruct,10.68918918918919,13.52,0.018198362147406732,75.0,1024.0,log log σ)) against O(n((cid:96) log σ)1/c log((cid:96) log σ)) for the ﬁrst extension method. It can be seen that for large log σ the space saving can be signiﬁcant. In the particular case where log σ = Ω(log n/(log log n)k) for some constant k and the | | (cid:96) = (log log n)k we can obtain O( P /B + k) using only O(n(log (cid:96) + log log σ)) bits of space. 28,log log log log log log log log log log log log log log log log log log log log log log log log log log log log log log log log log log log log log log log log log log log log log log log log log log log log log log log log log log log log log log log log log log log log log log log log log log log log log log log log log log log log log log log log log log log log log log log log log log log log log log log log log log log log log log log log log log log log log log log log log log log log log log log log log log log log log log log log log log log log log log log log log log log log log log log log log log log log log log log log log log log log log log log log log log log log log log log log log log log log log log log log log log log log log log log log log log log log log log log log log log log log log log log log log log log log log log log log log log log log log log log log log log log log log log log log log log log log log log log log log log log log log log log log log log log log log log log log log log log log log log log log log log log log log log log log log log log log log log log log log log log log log log log log log log log log log log log log log log log log log log log log log log log log log log log log log log log log log log log log log log log log log log log log log log log log log log log log log log log log log log log log log log log log log log log log log log log log log log log log log log log log log log log log log log log log log log log log log log log log log log log log log log log log log log log log log log log log log log log log log log log log log log log log log log log log log log log log log log log log log log log log log log log log log log log log log log log log log log log log log log log log log log log log log log log log log log log log log log log log log log log log log log log log log log log log log log log log log log log log log log log log log log log log log log log log log log log log log log log log log log log log log log log log log log log log log log log log log log log log log log log log log log log log log log log log log log log log log log log log log log log log log log log log log log log log log log log log log log log log log log log log log log log log log log log log log log log log log log log log log log log log log log log log log log log log log log log log log log log log log log log log log log log log log log log log log log log log log log log log log log log log log log log log log log log log log log log log log log log log log log log log log log log log log log log log log log log log log log log log log log log log log log log log log log log log log log log log log log log log log log log log log log log log log log log log log log log log log log log log log log log log log log log log log log log log log log log log log log log log log log log log log log log log log log log log log log log log log log log log log log log log log log log log log log log log log log log log log log log log log log log log log log log log log log log log log log log log log log log log log log log log log log log log log log log log log log log log log log log log log log log log log log log log log log log log log log log log log log log log log log log log log log log log log log log log log log log log log log log log log log log log log log log log log log log log log log log log log log log log log log log log log log log log log log log log log log log log log log log log log log log log log log log log log log log log log log log log log log log log log log log log log log log log log log log log log log log log log log log log log log log log log log log log log log log log log log log log log log log log log log log log log log log log log log log log log log log log log log log log log log log log log log log log log log log log log log log log log log log log log log log log log log log log log log log log log log log log log log log log log log log log log log log log log log log log log log log log log log log log log log log log
+hardest_shared,White_Burnt__1p0pct__102.tar_1408.2454.gz_baiphituyen_28_ori,nontext,White_Burnt,1p0pct,SmolVLM-500M-Instruct,0.2608695652173913,0.36,0.7441860465116279,25.0,18.0,3 − Figure 8: The regularized solution at t = for N = 3 and N = 4 with (cid:15) = 10 4. 4 29,"Figure 8: The regularized solution at 7/N for N = 3 and N = 4 with = 10,"
+hardest_shared,White_Burnt__1p0pct__102.tar_1408.2454.gz_baiphituyen_28_ori,nontext,White_Burnt,1p0pct,Nougat-Base (350M),0.5434782608695652,0.64,0.47368421052631576,25.0,13.0,3 − Figure 8: The regularized solution at t = for N = 3 and N = 4 with (cid:15) = 10 4. 4 29,Figure 8: The regularized solution at \(t=\frac{3}{4}\) for \(N=3\) and \(N=4\) with \(\epsilon=10^{-4}\).
+hardest_shared,White_Burnt__1p0pct__102.tar_1408.2454.gz_baiphituyen_28_ori,nontext,White_Burnt,1p0pct,InternVL3-1B-hf (938M),0.9782608695652174,1.16,0.5454545454545455,25.0,41.0,3 − Figure 8: The regularized solution at t = for N = 3 and N = 4 with (cid:15) = 10 4. 4 29,"Figure 8. The regularized solution at \( r = 3 \) and \( N = 4 \) with \( \epsilon = 10^{-1} \).
+
+For \( N = 3 \) and \( N = 4 \) with \( \epsilon = 10^{-1} \)."
+hardest_shared,White_Burnt__1p0pct__102.tar_1408.2454.gz_baiphituyen_28_ori,nontext,White_Burnt,1p0pct,Florence-2-large-ft (770M),1.6630434782608696,1.2,0.5142857142857142,25.0,45.0,3 − Figure 8: The regularized solution at t = for N = 3 and N = 4 with (cid:15) = 10 4. 4 29,"0.0-0.00-0-00-00.00.0.01-0,0.5-0 -0.50-0 .0.05-0 0.0 - 0.5 -0 .- 0.00 -0,00-1.0 0,0 -1.00 0.1 -0 -2.0 .1.5 0.2 0.3 0.4 0.6 0.7 0.8 0.9 0.10.0Figure 8: The regularized solution at / = 3 for N = 3 and N = 4 with e = 10 .-1,29"
+hardest_shared,White_Burnt__1p0pct__102.tar_1408.2454.gz_baiphituyen_28_ori,nontext,White_Burnt,1p0pct,GOT-OCR-2.0 (560M),10.869565217391305,20.0,0.07380073800738009,25.0,517.0,3 − Figure 8: The regularized solution at t = for N = 3 and N = 4 with (cid:15) = 10 4. 4 29,"Figure 8: The regularized solution at t = 3
+4 for N = 3 and N = 4 with ϵ = 10−4.
+4
+3
+4
+4
+4
+4
+4
+4
+4
+4
+4
+4
+4
+4
+4
+4
+4
+4
+4
+4
+4
+4
+4
+4
+4
+4
+4
+4
+4
+4
+4
+4
+4
+4
+4
+4
+4
+4
+4
+4
+4
+4
+4
+4
+4
+4
+4
+4
+4
+4
+4
+4
+4
+4
+4
+4
+4
+4
+4
+4
+4
+4
+4
+4
+4
+4
+4
+4
+4
+4
+4
+4
+4
+4
+4
+4
+4
+4
+4
+4
+4
+4
+4
+4
+4
+4
+4
+4
+4
+4
+4
+4
+4
+4
+4
+4
+4
+4
+4
+4
+4
+4
+4
+4
+4
+4
+4
+4
+4
+4
+4
+4
+4
+4
+4
+4
+4
+4
+4
+4
+4
+4
+4
+4
+4
+4
+4
+4
+4
+4
+4
+4
+4
+4
+4
+4
+4
+4
+4
+4
+4
+4
+4
+4
+4
+4
+4
+4
+4
+4
+4
+4
+4
+4
+4
+4
+4
+4
+4
+4
+4
+4
+4
+4
+4
+4
+4
+4
+4
+4
+4
+4
+4
+4
+4
+4
+4
+4
+4
+4
+4
+4
+4
+4
+4
+4
+4
+4
+4
+4
+4
+4
+4
+4
+4
+4
+4
+4
+4
+4
+4
+4
+4
+4
+4
+4
+4
+4
+4
+4
+4
+4
+4
+4
+4
+4
+4
+4
+4
+4
+4
+4
+4
+4
+4
+4
+4
+4
+4
+4
+4
+4
+4
+4
+4
+4
+4
+4
+4
+4
+4
+4
+4
+4
+4
+4
+4
+4
+4
+4
+4
+4
+4
+4
+4
+4
+4
+4
+4
+4
+4
+4
+4
+4
+4
+4
+4
+4
+4
+4
+4
+4
+4
+4
+4
+4
+4
+4
+4
+4
+4
+4
+4
+4
+4
+4
+4
+4
+4
+4
+4
+4
+4
+4
+4
+4
+4
+4
+4
+4
+4
+4
+4
+4
+4
+4
+4
+4
+4
+4
+4
+4
+4
+4
+4
+4
+4
+4
+4
+4
+4
+4
+4
+4
+4
+4
+4
+4
+4
+4
+4
+4
+4
+4
+4
+4
+4
+4
+4
+4
+4
+4
+4
+4
+4
+4
+4
+4
+4
+4
+4
+4
+4
+4
+4
+4
+4
+4
+4
+4
+4
+4
+4
+4
+4
+4
+4
+4
+4
+4
+4
+4
+4
+4
+4
+4
+4
+4
+4
+4
+4
+4
+4
+4
+4
+4
+4
+4
+4
+4
+4
+4
+4
+4
+4
+4
+4
+4
+4
+4
+4
+4
+4
+4
+4
+4
+4
+4
+4
+4
+4
+4
+4
+4
+4
+4
+4
+4
+4
+4
+4
+4
+4
+4
+4
+4
+4
+4
+4
+4
+4
+4
+4
+4
+4
+4
+4
+4
+4
+4
+4
+4
+4
+4
+4
+4
+4
+4
+4
+4
+4
+4
+4
+4
+4
+4
+4
+4
+4
+4
+4
+4
+4
+4
+4
+4
+4
+4
+4
+4
+4
+4
+4
+4
+4
+4
+4
+4
+4
+4
+4
+4
+4
+4
+4
+4
+4
+4
+4
+4
+4
+4
+4
+4
+4"
+hardest_shared,White_Whitener__1p0pct__104.tar_1507.01209.gz_ACM_MM_arxiv_11_ori,nontext,White_Whitener,1p0pct,Nougat-Base (350M),0.9030927835051547,1.0,0.0,70.0,9.0,"evitisoP erusaeM F evitisoP llaceR evitisoP noisicerP evitageN erusaeM F evitageN llaceR evitageN noisicerP tesataD redrosiD reviL 9.0 8.0 7.0 6.0 5.0 4.0 3.0 2.0 1.0 snoitanibmoC lenreK-erutaeF redrosiD reviL eht rof nwohs era snoitanibmoc lenrek erutaef tnereffid rof serusaem-f dna llacer ,noisicerp ehT .IIV elbaT ni detneserp atad sisylana ecnamrofrep eht fo noitazilausiV .4 .giF .tesatad 12 KR-DPD KL-DPD KR-TGG KL-TGG KR-TOGS KL-TOGS KR-TPGS KL-TPGS KR-PAA KL-PAA KR-VCM KL-VCM",Figure 1: The \(\Delta\)-\(\Delta\) asymmetry in the \(\Delta\)-\(\Delta\) asymmetry
+hardest_shared,White_Whitener__1p0pct__104.tar_1507.01209.gz_ACM_MM_arxiv_11_ori,nontext,White_Whitener,1p0pct,SmolVLM-500M-Instruct,0.9690721649484536,1.0,0.0,70.0,2.0,"evitisoP erusaeM F evitisoP llaceR evitisoP noisicerP evitageN erusaeM F evitageN llaceR evitageN noisicerP tesataD redrosiD reviL 9.0 8.0 7.0 6.0 5.0 4.0 3.0 2.0 1.0 snoitanibmoC lenreK-erutaeF redrosiD reviL eht rof nwohs era snoitanibmoc lenrek erutaef tnereffid rof serusaem-f dna llacer ,noisicerp ehT .IIV elbaT ni detneserp atad sisylana ecnamrofrep eht fo noitazilausiV .4 .giF .tesatad 12 KR-DPD KL-DPD KR-TGG KL-TGG KR-TOGS KL-TOGS KR-TPGS KL-TPGS KR-PAA KL-PAA KR-VCM KL-VCM",Liver Discharge.
+hardest_shared,White_Whitener__1p0pct__104.tar_1507.01209.gz_ACM_MM_arxiv_11_ori,nontext,White_Whitener,1p0pct,Florence-2-large-ft (770M),1.0845360824742267,1.2571428571428571,0.0,70.0,88.0,"evitisoP erusaeM F evitisoP llaceR evitisoP noisicerP evitageN erusaeM F evitageN llaceR evitageN noisicerP tesataD redrosiD reviL 9.0 8.0 7.0 6.0 5.0 4.0 3.0 2.0 1.0 snoitanibmoC lenreK-erutaeF redrosiD reviL eht rof nwohs era snoitanibmoc lenrek erutaef tnereffid rof serusaem-f dna llacer ,noisicerp ehT .IIV elbaT ni detneserp atad sisylana ecnamrofrep eht fo noitazilausiV .4 .giF .tesatad 12 KR-DPD KL-DPD KR-TGG KL-TGG KR-TOGS KL-TOGS KR-TPGS KL-TPGS KR-PAA KL-PAA KR-VCM KL-VCM","Precision PositivePrecision NegativeF Measure PositiveF Measure NegativeRealistic PositiveLiver Disorder Dataset0.9-0.8-0,7-0-0 .- 0.7-07-0 -0.6-0 0.5-0.-0.5 0.4-0 3-0 2-0--0.3-0+0.2-0=0.0-1-0Liver Disorders Dataaset-0DPD-RKDPD.RK-0GOT-LK-GOT.LKGOT RK-SOT-RKSOT-RLK-SCOT-LRK-DPD_RKGCT-L-K-SGOT-TLK- SOT-TRK-Feature-Kernel combinations-In the table (The number of performance data is present in the given data is shown as shown as long as the number of combinations are present in this data.In the number (in the present) and the number in the present data is in the number that is present as long for the number and the total number of columns and columns are shown as left-under diverter.12"
+hardest_shared,White_Whitener__1p0pct__104.tar_1507.01209.gz_ACM_MM_arxiv_11_ori,nontext,White_Whitener,1p0pct,GOT-OCR-2.0 (560M),2.6309278350515464,2.9285714285714284,0.0,70.0,205.0,"evitisoP erusaeM F evitisoP llaceR evitisoP noisicerP evitageN erusaeM F evitageN llaceR evitageN noisicerP tesataD redrosiD reviL 9.0 8.0 7.0 6.0 5.0 4.0 3.0 2.0 1.0 snoitanibmoC lenreK-erutaeF redrosiD reviL eht rof nwohs era snoitanibmoc lenrek erutaef tnereffid rof serusaem-f dna llacer ,noisicerp ehT .IIV elbaT ni detneserp atad sisylana ecnamrofrep eht fo noitazilausiV .4 .giF .tesatad 12 KR-DPD KL-DPD KR-TGG KL-TGG KR-TOGS KL-TOGS KR-TPGS KL-TPGS KR-PAA KL-PAA KR-VCM KL-VCM","PD-VRK
+PD-PRK
+PD-PRK
+PD-PRK
+PD-PRK
+PD-PRK
+PD-PRK
+PD-PRK
+PD-PRK
+PD-PRK
+PD-PRK
+PD-PRK
+PD-PRK
+PD-PRK
+PD-PRK
+PD-PRK
+PD-PRK
+PD-PRK
+PD-PRK
+PD-PRK
+PD-PRK
+PD-PRK
+PD-PRK
+PD-PRK
+PD-PRK
+PD-PRK
+PD-PRK
+PD-PRK
+PD-PRK
+PD-PRK
+PD-PRK
+PD-PRK
+PD-PRK
+PD-PRK
+PD-PRK
+PD-PRK
+PD-PRK
+PD-PRK
+PD-PRK
+PD-PRK
+PD-PRK
+PD-PRK
+PD-PRK
+PD-PRK
+PD-PRK
+PD-PRK
+PD-PRK
+PD-PRK
+PD-PRK
+PD-PRK
+PD-PRK
+PD-PRK
+PD-PRK
+PD-PRK
+PD-PRK
+PD-PRK
+PD-PRK
+PD-PRK
+PD-PRK
+PD-PRK
+PD-PRK
+PD-PRK
+PD-PRK
+PD-PRK
+PD-PRK
+PD-PRK
+PD-PRK
+PD-PRK
+PD-PRK
+PD-PRK
+PD-PRK
+PD-PRK
+PD-PRK
+PD-PRK
+PD-PRK
+PD-PRK
+PD-PRK
+PD-PRK
+PD-PRK
+PD-PRK
+PD-PRK
+PD-PRK
+PD-PRK
+PD-PRK
+PD-PRK
+PD-PRK
+PD-PRK
+PD-PRK
+PD-PRK
+PD-PRK
+PD-PRK
+PD-PRK
+PD-PRK
+PD-PRK
+PD-PRK
+PD-PRK
+PD-PRK
+PD-PRK
+PD-PRK
+PD-PRK
+PD-PRK
+PD-PRK
+PD-PRK
+PD-PRK
+PD-PRK
+PD-PRK
+PD-PRK
+PD-PRK
+PD-PRK
+PD-PRK
+PD-PRK
+PD-PRK
+PD-PRK
+PD-PRK
+PD-PRK
+PD-PRK
+PD-PRK
+PD-PRK
+PD-PRK
+PD-PRK
+PD-PRK
+PD-PRK
+PD-PRK
+PD-PRK
+PD-PRK
+PD-PRK
+PD-PRK
+PD-PRK
+PD-PRK
+PD-PRK
+PD-PRK
+PD-PRK
+PD-PRK
+PD-PRK
+PD-PRK
+PD-PRK
+PD-PRK
+PD-PRK
+PD-PRK
+PD-PRK
+PD-PRK
+PD-PRK
+PD-PRK
+PD-PRK
+PD-PRK
+PD-PRK
+PD-PRK
+PD-PRK
+PD-PRK
+PD-PRK
+PD-PRK
+PD-PRK
+PD-PRK
+PD-PRK
+PD-PRK
+PD-PRK
+PD-PRK
+PD-PRK
+PD-PRK
+PD-PRK
+PD-PRK
+PD-PRK
+PD-PRK
+PD-PRK
+PD-PRK
+PD-PRK
+PD-PRK
+PD-PRK
+PD-PRK
+PD-PRK
+PD-PRK
+PD-PRK
+PD-PRK
+PD-PRK
+PD-PRK
+PD-PRK
+PD-PRK
+PD-PRK
+PD-PRK
+PD-PRK
+PD-PRK
+PD-PRK
+PD-PRK
+PD-PRK
+PD-PRK
+PD-PRK
+PD-PRK
+PD-PRK
+PD-PRK
+PD-PRK
+PD-PRK
+PD-PRK
+PD-PRK
+PD-PRK
+PD-PRK
+PD-PRK
+PD-PRK
+PD-PRK
+PD-PRK
+PD-PRK
+PD-PRK
+PD-PRK
+PD-PRK
+PD-PRK
+PD-PRK"
+hardest_shared,White_Whitener__1p0pct__104.tar_1507.01209.gz_ACM_MM_arxiv_11_ori,nontext,White_Whitener,1p0pct,InternVL3-1B-hf (938M),9.041237113402062,8.885714285714286,0.0,70.0,622.0,"evitisoP erusaeM F evitisoP llaceR evitisoP noisicerP evitageN erusaeM F evitageN llaceR evitageN noisicerP tesataD redrosiD reviL 9.0 8.0 7.0 6.0 5.0 4.0 3.0 2.0 1.0 snoitanibmoC lenreK-erutaeF redrosiD reviL eht rof nwohs era snoitanibmoc lenrek erutaef tnereffid rof serusaem-f dna llacer ,noisicerp ehT .IIV elbaT ni detneserp atad sisylana ecnamrofrep eht fo noitazilausiV .4 .giF .tesatad 12 KR-DPD KL-DPD KR-TGG KL-TGG KR-TOGS KL-TOGS KR-TPGS KL-TPGS KR-PAA KL-PAA KR-VCM KL-VCM","Yes, I can transcribe the visible text on this document page. Here is the transcription:
+
+---
+
+**Figure 4: Visualization of the performance analysis**
+
+In Table 1, the performance analysis is shown for the liver and the feature combination kernel (KNN) kernel combination for the Liver Dataset.
+
+---
+
+**Liver Dataset**
+
+**Precision Positive**
+
+**Recall Positive**
+
+**F Measure Positive**
+
+**F Measure Negative**
+
+**F Measure Negative**
+
+**Precision Negative**
+
+**Recall Negative**
+
+**F Measure Positive**
+
+**F Measure Negative**
+
+**F Measure Negative**
+
+**F Measure Negative**
+
+**F Measure Negative**
+
+**F Measure Negative**
+
+**F Measure Negative**
+
+**F Measure Negative**
+
+**F Measure Negative**
+
+**F Measure Negative**
+
+**F Measure Negative**
+
+**F Measure Negative**
+
+**F Measure Negative**
+
+**F Measure Negative**
+
+**F Measure Negative**
+
+**F Measure Negative**
+
+**F Measure Negative**
+
+**F Measure Negative**
+
+**F Measure Negative**
+
+**F Measure Negative**
+
+**F Measure Negative**
+
+**F Measure Negative**
+
+**F Measure Negative**
+
+**F Measure Negative**
+
+**F Measure Negative**
+
+**F Measure Negative**
+
+**F Measure Negative**
+
+**F Measure Negative**
+
+**F Measure Negative**
+
+**F Measure Negative**
+
+**F Measure Negative**
+
+**F Measure Negative**
+
+**F Measure Negative**
+
+**F Measure Negative**
+
+**F Measure Negative**
+
+**F Measure Negative**
+
+**F Measure Negative**
+
+**F Measure Negative**
+
+**F Measure Negative**
+
+**F Measure Negative**
+
+**F Measure Negative**
+
+**F Measure Negative**
+
+**F Measure Negative**
+
+**F Measure Negative**
+
+**F Measure Negative**
+
+**F Measure Negative**
+
+**F Measure Negative**
+
+**F Measure Negative**
+
+**F Measure Negative**
+
+**F Measure Negative**
+
+**F Measure Negative**
+
+**F Measure Negative**
+
+**F Measure Negative**
+
+**F Measure Negative**
+
+**F Measure Negative**
+
+**F Measure Negative**
+
+**F Measure Negative**
+
+**F Measure Negative**
+
+**F Measure Negative**
+
+**F Measure Negative**
+
+**F Measure Negative**
+
+**F Measure Negative**
+
+**F Measure Negative**
+
+**F Measure Negative**
+
+**F Measure Negative**
+
+**F Measure Negative**
+
+**F Measure Negative**
+
+**F Measure Negative**
+
+**F Measure Negative**
+
+**F Measure Negative**
+
+**F Measure Negative**
+
+**F Measure Negative**
+
+**F Measure Negative**
+
+**F Measure Negative**
+
+**F Measure Negative**
+
+**F Measure Negative**
+
+**F Measure Negative**
+
+**F Measure Negative**
+
+**F Measure Negative**
+
+**F Measure Negative**
+
+**F Measure Negative**
+
+**F Measure Negative**
+
+**F Measure Negative**
+
+**F Measure Negative**
+
+**F Measure Negative**
+
+**F Measure Negative**
+
+**F Measure Negative**
+
+**F Measure Negative**
+
+**F Measure Negative**
+
+**F Measure Negative**
+
+**F Measure Negative**
+
+**F Measure Negative**
+
+**F Measure Negative**
+
+**F Measure Negative**
+
+**F Measure Negative**
+
+**F Measure Negative**
+
+**F Measure Negative**
+
+**F Measure Negative**
+
+**F Measure Negative**
+
+**F Measure Negative**
+
+**F Measure Negative**
+
+**F Measure Negative**
+
+**F Measure Negative**
+
+**F Measure Negative**
+
+**F Measure Negative**
+
+**F Measure Negative**
+
+**F Measure Negative**
+
+**F Measure Negative**
+
+**F Measure Negative**
+
+**F Measure Negative**
+
+**F Measure Negative**
+
+**F Measure Negative**
+
+**F Measure Negative**
+
+**F Measure Negative**
+
+**F Measure Negative**
+
+**F Measure Negative**
+
+**F Measure Negative**
+
+**F Measure Negative**
+
+**F Measure Negative**
+
+**F Measure Negative**
+
+**F Measure Negative**
+
+**F Measure Negative**
+
+**F Measure Negative**
+
+**F Measure Negative**
+
+**F Measure Negative**
+
+**F Measure Negative**
+
+**F Measure Negative**
+
+**F Measure Negative**
+
+**F Measure Negative**
+
+**F Measure Negative**
+
+**F Measure Negative**
+
+**F Measure Negative**
+
+**F Measure Negative**
+
+**F Measure Negative**
+
+**F Measure Negative**
+
+**F Measure Negative**
+
+**F Measure Negative**
+
+**F Measure Negative**
+
+**F Measure Negative**
+
+**F Measure Negative**
+
+**F Measure Negative**
+
+**F Measure Negative**
+
+**F Measure Negative**
+
+**F Measure Negative**
+
+**F Measure Negative**
+
+**F Measure Negative**
+
+**F Measure Negative**
+
+**F Measure Negative**
+
+**F Measure Negative**
+
+**F Measure Negative**
+
+**F Measure Negative**
+
+**F Measure Negative**
+
+**F Measure Negative**
+
+**F Measure Negative**
+
+**F Measure Negative**
+
+**F Measure Negative**
+
+**F Measure Negative**
+
+**F Measure Negative**
+
+**F Measure Negative**
+
+**F Measure Negative**
+
+**F Measure Negative**
+
+**F Measure Negative**
+
+**F Measure Negative**
+
+**F Measure Negative**
+
+**F Measure Negative**
+
+**F Measure Negative**
+
+**F Measure Negative**
+
+**F Measure Negative**
+
+**F Measure Negative**
+
+**F Measure Negative**
+
+**F Measure Negative**
+
+**F Measure Negative**
+
+**F Measure Negative**
+
+**F Measure Negative**
+
+**F Measure Negative**
+
+**F Measure Negative**
+
+**F Measure Negative**
+
+**F Measure Negative**
+
+**F Measure Negative**
+
+**F Measure Negative**
+
+**F Measure Negative**
+
+**F Measure Negative**
+
+**F Measure Negative**
+
+**F Measure Negative**
+
+**F Measure Negative**
+
+**"

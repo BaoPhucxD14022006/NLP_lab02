@@ -1,0 +1,36 @@
+# Python & Virtual Environments
+__pycache__/
+*.py[cod]
+*.pyo
+.venv/
+venv/
+env/
+
+# Jupyter Notebook checkpoints
+.ipynb_checkpoints/
+
+# Raw OPRB dataset downloads & Hugging Face cache (large files)
+oprb_test/
+_compare_extracted/
+hf_cache/
+*.tar.gz
+
+# Redundant ZIP archives (unzipped folders are tracked directly)
+*.zip
+*.pdf
+
+# LaTeX build artifacts
+report_latex/*.aux
+report_latex/*.log
+report_latex/*.out
+report_latex/*.toc
+report_latex/*.fls
+report_latex/*.fdb_latexmk
+report_latex/*.synctex.gz
+
+# OS & Editor files
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/
+.idea/

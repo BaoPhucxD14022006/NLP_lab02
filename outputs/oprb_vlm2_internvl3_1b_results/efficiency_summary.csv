@@ -1,0 +1,2 @@
+model_id,model_name,model_category,total_params,params_millions,model_size_mb,peak_vram_gib,single_image_latency_sec,mean_latency_sec,throughput_pages_per_sec,batch_size,max_new_tokens,n_success,sample_manifest_sha256,mean_cer,mean_wer,mean_token_precision,mean_token_recall,mean_token_f1,gpu_name
+OpenGVLab/InternVL3-1B-hf,InternVL3-1B-hf (938M),VLM,938193024,938.19,1789.46,2.825,30.6493,8.1258,0.123,4,1024,1500,6564c53982a11ca3,0.7565,0.9043,0.4582,0.3395,0.3682,Tesla T4

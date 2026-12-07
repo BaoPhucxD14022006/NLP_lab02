@@ -1,0 +1,2 @@
+model_id,model_name,model_category,total_params,params_millions,model_size_mb,peak_vram_gib,single_image_latency_sec,mean_latency_sec,throughput_pages_per_sec,batch_size,max_new_tokens,n_success,sample_manifest_sha256,mean_cer,mean_wer,mean_token_precision,mean_token_recall,mean_token_f1,gpu_name
+HuggingFaceTB/SmolVLM-500M-Instruct,SmolVLM-500M-Instruct,VLM,507482304,507.48,967.95,1.504,15.3535,9.063,0.11,4,1024,1500,6564c53982a11ca3,0.9858,1.0842,0.4665,0.065,0.0763,Tesla T4

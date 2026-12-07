@@ -1,0 +1,21 @@
+{
+  "mean_cer": 0.5653703496330882,
+  "mean_wer": 0.619336591304852,
+  "mean_token_precision": 0.7845683117894997,
+  "mean_token_recall": 0.47017690469511575,
+  "mean_token_f1": 0.55930332907562,
+  "mean_latency_sec": 1.3249494584826667,
+  "model_id": "facebook/nougat-base",
+  "model_name": "Nougat-Base (350M)",
+  "model_category": "OCR",
+  "total_params": 348687992,
+  "model_size_mb": 665.0695648193359,
+  "peak_vram_gib": 1.9139103889465332,
+  "single_image_latency_sec": 6.391074079000002,
+  "throughput_pages_per_sec": 0.7547457705633549,
+  "n_success": 1500,
+  "n_skipped_empty_gt": 0,
+  "n_errors": 0,
+  "n_possibly_truncated": 975,
+  "stopped_early": false
+}

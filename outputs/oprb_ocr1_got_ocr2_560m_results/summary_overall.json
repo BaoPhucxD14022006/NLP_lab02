@@ -1,0 +1,21 @@
+{
+  "mean_cer": 0.549478556611398,
+  "mean_wer": 0.7511658950789898,
+  "mean_token_precision": 0.5880888413983539,
+  "mean_token_recall": 0.41912097958564226,
+  "mean_token_f1": 0.4546171483162125,
+  "mean_latency_sec": 20.399700233427634,
+  "model_id": "stepfun-ai/GOT-OCR-2.0-hf",
+  "model_name": "GOT-OCR-2.0 (560M)",
+  "model_category": "OCR",
+  "total_params": 560528640,
+  "model_size_mb": 1069.12353515625,
+  "peak_vram_gib": 13.505760192871094,
+  "single_image_latency_sec": 18.441239360999987,
+  "throughput_pages_per_sec": 0.04902032816939959,
+  "n_success": 1499,
+  "n_skipped_empty_gt": 0,
+  "n_errors": 1,
+  "n_possibly_truncated": 906,
+  "stopped_early": false
+}

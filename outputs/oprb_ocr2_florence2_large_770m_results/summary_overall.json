@@ -1,0 +1,21 @@
+{
+  "mean_cer": 0.5810269412735131,
+  "mean_wer": 0.8114774077985506,
+  "mean_token_precision": 0.48877080668864875,
+  "mean_token_recall": 0.35503331817099054,
+  "mean_token_f1": 0.39888902768655504,
+  "mean_latency_sec": 1.9458707929880001,
+  "model_id": "florence-community/Florence-2-large-ft",
+  "model_name": "Florence-2-large-ft (770M)",
+  "model_category": "OCR",
+  "total_params": 770213888,
+  "model_size_mb": 1469.06640625,
+  "peak_vram_gib": 4.4336700439453125,
+  "single_image_latency_sec": 6.455748268999969,
+  "throughput_pages_per_sec": 0.5139087361830641,
+  "n_success": 1500,
+  "n_skipped_empty_gt": 0,
+  "n_errors": 0,
+  "n_possibly_truncated": 499,
+  "stopped_early": false
+}

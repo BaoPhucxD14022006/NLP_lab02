@@ -1,0 +1,3 @@
+category,n_pages,empty_gt_pages,mean_gt_words,median_gt_words,min_gt_words,max_gt_words,mean_gt_chars,mean_width,mean_height
+nontext,500,0,503.708,462.0,5,1228,2856.136,788.572,1028.714
+text,1000,0,536.683,501.0,5,1453,2867.928,791.493,1029.946

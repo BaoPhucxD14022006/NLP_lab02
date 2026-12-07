@@ -1,0 +1,13 @@
+category,occlusion_group,occlusion_type,n_pages,mean_gt_words
+nontext,Dark,Black_Ink,90,506.2888888888889
+nontext,Light,White_Burnt,89,548.2921348314607
+nontext,Light,White_Whitener,89,488.02247191011236
+nontext,See Through,Through_Dust,90,500.26666666666665
+nontext,See Through,Through_Stamp,71,464.0
+nontext,Synthetic Scribble,Sim,71,508.28169014084506
+text,Dark,Black_Ink,167,554.0838323353294
+text,Light,White_Burnt,166,522.4939759036145
+text,Light,White_Whitener,166,543.289156626506
+text,See Through,Through_Dust,167,500.5329341317365
+text,See Through,Through_Stamp,167,548.9161676646706
+text,Synthetic Scribble,Sim,167,550.7365269461078

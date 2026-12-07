@@ -1,0 +1,21 @@
+{
+  "mean_cer": 0.9857598512289515,
+  "mean_wer": 1.0842233935443286,
+  "mean_token_precision": 0.46651836199557434,
+  "mean_token_recall": 0.06500387760643159,
+  "mean_token_f1": 0.07631248788123002,
+  "mean_latency_sec": 9.06296255002466,
+  "model_id": "HuggingFaceTB/SmolVLM-500M-Instruct",
+  "model_name": "SmolVLM-500M-Instruct",
+  "model_category": "VLM",
+  "total_params": 507482304,
+  "model_size_mb": 967.9456787109375,
+  "peak_vram_gib": 1.5043134689331055,
+  "single_image_latency_sec": 15.353534526999965,
+  "throughput_pages_per_sec": 0.11033919587334928,
+  "n_success": 1500,
+  "n_skipped_empty_gt": 0,
+  "n_errors": 0,
+  "n_possibly_truncated": 550,
+  "stopped_early": false
+}
